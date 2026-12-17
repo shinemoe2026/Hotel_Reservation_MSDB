@@ -85,3 +85,7 @@ dataset before repeating these tasks.
 ## Conclusion
 
 This project demonstrates the practical application of relational database concepts and SQL programming in a hotel reservation environment.
+
+## Video Presentation
+
+Watch the Hotel Reservation Management System Presentation:  https://youtu.be/wd3kRTe_0Mw
